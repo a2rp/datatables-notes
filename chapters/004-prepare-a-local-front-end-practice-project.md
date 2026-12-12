@@ -147,3 +147,7 @@ The solution has two matching columns, two practice rows, a unique ID, and a def
 - Confirm a plain HTML table works before adding interactive behavior.
 - `defer` is a convenient way to run a script after document parsing.
 - Use the browser Console and verify paths when something fails to load.
+
+## References
+
+- [DataTables installation](https://datatables.net/manual/installation)

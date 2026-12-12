@@ -121,3 +121,7 @@ The explicit `null` prevents the default top-right search from remaining alongsi
 - Use arrays when feature order within a slot matters.
 - Set an old slot to `null` when relocating its control.
 - Keep the layout responsive and easy to understand.
+
+## References
+
+- [DataTables layout option](https://datatables.net/reference/option/layout)

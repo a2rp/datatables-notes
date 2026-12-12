@@ -135,3 +135,7 @@ Create three table headings in the same order. The score is displayed and can st
 - `data` maps an object property to one column.
 - Per-column options control search, ordering, and other behavior.
 - Verify property spelling and column counts when values are missing.
+
+## References
+
+- [DataTables columns.data](https://datatables.net/reference/option/columns.data)

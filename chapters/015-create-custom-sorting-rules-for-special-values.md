@@ -119,3 +119,7 @@ Ascending order uses the rank, while the displayed cell contains the original ur
 - Use renderer data types to keep display text separate from sort values.
 - Define an explicit rank for non-alphabetical categories.
 - Implement equivalent rules on the server when server-side processing is used.
+
+## References
+
+- [DataTables ordering](https://datatables.net/manual/ordering)

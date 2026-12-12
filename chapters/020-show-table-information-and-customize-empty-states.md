@@ -95,3 +95,7 @@ The wording distinguishes an empty task list from a filter that produces no matc
 - Empty data and zero search matches are different states.
 - A request error is neither of those states.
 - Use language strings to make table feedback specific and readable.
+
+## References
+
+- [DataTables language option](https://datatables.net/reference/option/language)

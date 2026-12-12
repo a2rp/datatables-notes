@@ -114,3 +114,7 @@ The caption identifies the table, the header row labels columns, and each task n
 - Captions and explicit headings provide useful context.
 - Keep each row aligned with the same column structure.
 - Give custom table controls proper labels and visible keyboard focus.
+
+## References
+
+- [DataTables accessibility](https://datatables.net/manual/accessibility)

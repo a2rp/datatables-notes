@@ -121,3 +121,7 @@ This solution imports one instance, includes its CSS, guards against a missing e
 - Modern module-based projects can import the constructor and stylesheet from the installed package.
 - Use a development server and verify both behavior and styling.
 - Keep dependency versions consistent and avoid duplicate library copies.
+
+## References
+
+- [DataTables installation](https://datatables.net/manual/installation)

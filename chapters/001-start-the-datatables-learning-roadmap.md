@@ -144,3 +144,7 @@ The table has a header and body, the `id` matches the selector, and the option s
 - Data can come from markup, JavaScript, or a server response.
 - Client-side and server-side processing suit different dataset sizes and needs.
 - Security and data storage remain responsibilities of the application.
+
+## References
+
+- [DataTables manual](https://datatables.net/manual/)

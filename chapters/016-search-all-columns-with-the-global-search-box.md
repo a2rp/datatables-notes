@@ -106,3 +106,7 @@ The label explains the field purpose. The button reads its value, trims surround
 - Use `.search(value).draw()` for a programmatic query.
 - Visible layout controls and search capability are separate concerns.
 - Never send confidential data to the browser just to hide it there.
+
+## References
+
+- [DataTables search option](https://datatables.net/reference/option/search)

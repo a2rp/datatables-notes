@@ -129,3 +129,7 @@ The control words are translated and the placeholder tokens are preserved for dy
 - Preserve DataTables placeholder tokens in translated strings.
 - Use locale-aware formatters for dates and numbers.
 - Test translated layouts at narrow widths and with realistic data.
+
+## References
+
+- [DataTables internationalisation](https://datatables.net/manual/i18n)

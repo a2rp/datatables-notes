@@ -132,3 +132,7 @@ The early `return` stops the callback when the table is missing. When it exists,
 - JavaScript objects and arrays are common data shapes for table records.
 - Wait until markup exists before initializing a table.
 - Keep one initialization style per table and follow the installed version.
+
+## References
+
+- [DataTables installation](https://datatables.net/manual/installation)

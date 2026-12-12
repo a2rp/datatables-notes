@@ -139,3 +139,7 @@ The response must contain an array at `payload.people`; each row object must con
 - `columns.data` locates each value inside a row object.
 - Dotted paths can address nested JSON properties.
 - Validate response shape and show errors instead of silently masking failures.
+
+## References
+
+- [DataTables ajax.dataSrc](https://datatables.net/reference/option/ajax.dataSrc)

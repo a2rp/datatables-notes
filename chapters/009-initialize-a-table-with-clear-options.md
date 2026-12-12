@@ -133,3 +133,7 @@ The options above communicate that this is a small static list. For a large data
 - Use booleans rather than quoted strings for feature flags.
 - Separate visible layout controls from the underlying feature behavior.
 - Keep configuration consistent with the actual table use case.
+
+## References
+
+- [DataTables options](https://datatables.net/reference/option/)

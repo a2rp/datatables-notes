@@ -104,3 +104,7 @@ The first column has index `0`. Ascending order arranges text from A to Z. The H
 - Create one DataTable instance for the table.
 - Use options to adjust page size and initial order.
 - Check the rendered controls and browser Console to verify the setup.
+
+## References
+
+- [DataTables manual](https://datatables.net/manual/)

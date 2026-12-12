@@ -126,3 +126,7 @@ The server response must have a shape like `{ "results": [{ "title": "Web Basics
 - Match `dataSrc` to the exact location of the JSON row array.
 - Match each column definition to the row object's property.
 - The server must apply access rules and return safe, authorized data.
+
+## References
+
+- [DataTables Ajax data source](https://datatables.net/manual/ajax)

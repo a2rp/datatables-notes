@@ -142,3 +142,7 @@ Add a `#courses` table with three matching headings. DataTables reads each objec
 - Object data needs column-to-property mapping.
 - Use one deliberate source for the initial rows.
 - Ajax loading does not automatically enable server-side processing.
+
+## References
+
+- [DataTables data sources](https://datatables.net/manual/data/)

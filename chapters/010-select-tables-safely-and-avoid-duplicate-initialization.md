@@ -127,3 +127,7 @@ The code checks every matching element separately. The option is identical for a
 - Check a selector result before passing it to the constructor.
 - Give one function or component ownership of each table instance.
 - Use an initialization guard only when the application lifecycle needs it.
+
+## References
+
+- [DataTables isDataTable](https://datatables.net/reference/api/DataTable.isDataTable())

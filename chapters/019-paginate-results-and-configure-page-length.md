@@ -108,3 +108,7 @@ The initial page size is one of the choices in the menu, so the control can repr
 - `lengthMenu` offers a few useful page-size choices.
 - Client-side paging still loads all client-side data.
 - Use layout slots to position controls and remove the old slot when relocating one.
+
+## References
+
+- [DataTables pageLength option](https://datatables.net/reference/option/pageLength)

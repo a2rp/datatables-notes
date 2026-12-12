@@ -150,3 +150,7 @@ The callback is always called, so DataTables can finish the draw. The separate s
 - Give users a clear loading and failure message.
 - Call the DataTables Ajax callback with a predictable result.
 - Log technical details responsibly and keep internal errors out of public messages.
+
+## References
+
+- [DataTables Ajax errors](https://datatables.net/manual/tech-notes/7)

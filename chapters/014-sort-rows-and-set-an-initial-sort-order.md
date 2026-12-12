@@ -105,3 +105,7 @@ Column 1 is the date, so ascending order puts earlier ISO dates first. Column 0 
 - Use `'asc'` for ascending and `'desc'` for descending order.
 - Multiple order rules run in the listed priority order.
 - Keep numbers and dates in sort-friendly formats.
+
+## References
+
+- [DataTables order option](https://datatables.net/reference/option/order)

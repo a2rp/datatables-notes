@@ -141,3 +141,7 @@ This assumes the row objects have numeric `price` properties and that the two in
 - Use the original numeric property for range comparisons.
 - Redraw after filter inputs change, and clear both values and filters on reset.
 - Apply custom filtering on the server when using server-side processing.
+
+## References
+
+- [DataTables search API](https://datatables.net/manual/plug-ins/search)

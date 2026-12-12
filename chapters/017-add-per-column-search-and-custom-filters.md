@@ -122,3 +122,7 @@ The second column has index `1`. Its values should use the same category labels 
 - Clear a column filter with an empty string.
 - External selects and inputs need labels and event listeners.
 - Combine filter updates before drawing when possible.
+
+## References
+
+- [DataTables search() API](https://datatables.net/reference/api/search())

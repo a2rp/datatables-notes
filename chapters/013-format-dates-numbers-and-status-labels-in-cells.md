@@ -137,3 +137,7 @@ This solution expects ISO date strings such as `2026-04-15` and numeric scores. 
 - Keep source values in a form suitable for sorting and filtering.
 - Handle missing or invalid values deliberately.
 - Make status understandable with text, not color alone.
+
+## References
+
+- [DataTables renderers](https://datatables.net/manual/data/renderers)

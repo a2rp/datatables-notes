@@ -136,3 +136,7 @@ The display branch adds a readable suffix. Other operations receive the numeric 
 - Preserve number/date values for sorting instead of sorting formatted text.
 - Keep renderers pure and predictable.
 - Treat user-provided values as text unless HTML has been safely prepared.
+
+## References
+
+- [DataTables columns.render](https://datatables.net/reference/option/columns.render)

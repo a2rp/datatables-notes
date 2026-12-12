@@ -143,3 +143,7 @@ The first column reads `title`, the second reads `author`, and the third reads `
 - Data source and processing mode are separate decisions.
 - DataTables manages the interactive table view, not database storage or permissions.
 - Choose a table when readers benefit from comparing values across records.
+
+## References
+
+- [DataTables manual](https://datatables.net/manual/)
