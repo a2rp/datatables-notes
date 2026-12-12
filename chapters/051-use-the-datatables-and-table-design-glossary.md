@@ -116,3 +116,7 @@ new DataTable('#orders', {
 - Use stable identifiers and explicit column mappings.
 - Keep display formatting separate from sortable data.
 - Security terms describe server responsibilities as well as browser behavior.
+
+## References
+
+- [DataTables glossary](https://datatables.net/manual/), [DataTables API reference](https://datatables.net/reference/api/)

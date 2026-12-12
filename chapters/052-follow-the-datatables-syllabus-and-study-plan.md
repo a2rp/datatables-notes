@@ -98,3 +98,7 @@ This goal is specific, testable, and includes a clear stopping condition.
 ## Closing note
 
 DataTables is most effective when paired with clear HTML, predictable data, and careful server design. Keep practicing with small examples, verify each behavior, and choose extensions only when they solve a real interface need.
+
+## References
+
+- [DataTables manual](https://datatables.net/manual/), [DataTables examples](https://datatables.net/examples/), [DataTables download builder](https://datatables.net/download/)
