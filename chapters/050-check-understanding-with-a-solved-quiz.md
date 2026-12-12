@@ -206,3 +206,7 @@ Score is the third column, index `2`. The mappings now match the object properti
 - **Below 10:** Work through the early chapters again, typing each example into a practice project.
 
 The score is a study aid, not a measure of professional readiness. Keep practicing on small, realistic examples.
+
+## References
+
+- [DataTables manual](https://datatables.net/manual/), [DataTables examples](https://datatables.net/examples/)

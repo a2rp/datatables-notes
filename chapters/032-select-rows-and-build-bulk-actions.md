@@ -128,3 +128,7 @@ The page needs an element such as `<p id="selectedCount" role="status"></p>`. Th
 - Read selected records through the DataTables API.
 - Confirm bulk actions and handle request failures.
 - The server must authorize every bulk operation independently.
+
+## References
+
+- [Select extension](https://datatables.net/extensions/select/), [selected() API](https://datatables.net/reference/api/rows().selected())

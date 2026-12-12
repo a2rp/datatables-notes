@@ -112,3 +112,7 @@ Load the matching SearchBuilder JavaScript and styles, and confirm the extension
 - SearchBuilder helps combine multiple conditions.
 - Choose the lightest filter interface that solves the user's task.
 - Validate and authorize every server-side filter independently.
+
+## References
+
+- [SearchBuilder extension](https://datatables.net/extensions/searchbuilder/), [SearchPanes extension](https://datatables.net/extensions/searchpanes/)

@@ -125,3 +125,7 @@ This assumes Department is column index 2 and that the form has `department` and
 - Apply related filter changes together, then draw once.
 - Keep input state and table state synchronized.
 - Initialize once and clean up handlers when a component is removed.
+
+## References
+
+- [DataTables events](https://datatables.net/reference/event/), [DataTables API](https://datatables.net/reference/api/)

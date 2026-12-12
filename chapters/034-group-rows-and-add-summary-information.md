@@ -118,3 +118,7 @@ Load the compatible RowGroup extension and create a table with matching headings
 - Grouping labels can show useful counts.
 - Footer callbacks can summarize filtered numeric values.
 - Recalculate summaries as the displayed data changes.
+
+## References
+
+- [RowGroup extension](https://datatables.net/extensions/rowgroup/), [rowGroup option](https://datatables.net/reference/option/rowGroup)

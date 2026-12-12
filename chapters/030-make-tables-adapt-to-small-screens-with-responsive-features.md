@@ -113,3 +113,7 @@ The name remains most important. Verify the actual mobile details behavior and a
 - Set priorities according to the user's task, not arbitrary column order.
 - Test at narrow widths with realistic content.
 - A hidden browser column is not a security boundary.
+
+## References
+
+- [DataTables Responsive extension](https://datatables.net/extensions/responsive/), [Responsive manual](https://datatables.net/extensions/responsive/)

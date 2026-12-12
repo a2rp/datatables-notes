@@ -129,3 +129,7 @@ The earlier mapping requested a property that did not exist. Matching `fullName`
 - Confirm structure, imports, response shape, and property paths separately.
 - Test search, ordering, paging, empty states, failure states, and keyboard access.
 - Use known sample data and clear expected outcomes.
+
+## References
+
+- [DataTables technical notes](https://datatables.net/manual/tech-notes), [DataTables troubleshooting](https://datatables.net/manual/tech-notes)

@@ -157,3 +157,7 @@ The fourth column has index `3`. An empty selection clears the stock filter. Cat
 ## Project review
 
 This catalog uses client-side data appropriate for a small practice dataset. A real catalog should load only fields the visitor may see, use server-side processing when appropriate, and enforce access on the server. Continue to the next project to practice Ajax-powered data.
+
+## References
+
+- [DataTables data sources](https://datatables.net/manual/data/), [Search API](https://datatables.net/reference/api/search())

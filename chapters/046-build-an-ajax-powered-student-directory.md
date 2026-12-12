@@ -146,3 +146,7 @@ The year string appears in the ISO date, so the column filter finds dates contai
 ## Project review
 
 The directory now has a defined JSON contract, mapped columns, a cohort control, and feedback for loading and empty results. A production directory must additionally define privacy, authorization, server-side filtering, and operational error handling.
+
+## References
+
+- [DataTables Ajax data](https://datatables.net/manual/ajax), [ajax.dataSrc option](https://datatables.net/reference/option/ajax.dataSrc)

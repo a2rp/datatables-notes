@@ -120,3 +120,7 @@ The `data` array includes only the requested page. In a real endpoint, counts an
 - The response includes draw, total count, filtered count, and page rows.
 - Validate all request values and allow-list sortable/searchable fields.
 - Authentication and authorization belong on the server.
+
+## References
+
+- [Server-side processing manual](https://datatables.net/manual/server-side), [serverSide option](https://datatables.net/reference/option/serverSide)

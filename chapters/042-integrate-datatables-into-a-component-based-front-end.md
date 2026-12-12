@@ -124,3 +124,7 @@ Use the imports and `DataTable.use(DtCore)` registration shown earlier in the mo
 - Register the DataTables core once with the wrapper.
 - Define columns as components and provide data through props or Ajax.
 - Update React data immutably and do not manually edit framework-owned table DOM.
+
+## References
+
+- [DataTables installation](https://datatables.net/manual/installation), [DataTables API](https://datatables.net/reference/api/)

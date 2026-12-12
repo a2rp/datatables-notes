@@ -141,3 +141,7 @@ Add a labeled `teamFilter` select to the page and update the existing `ajax.data
 ## Project review
 
 This dashboard delegates filtering and paging to the server, sends a custom status filter, formats totals for display, and keeps data access on the server. Test query efficiency and authorization with realistic sample records before using the pattern in a real application.
+
+## References
+
+- [Server-side processing](https://datatables.net/manual/server-side), [paging API](https://datatables.net/reference/api/page())

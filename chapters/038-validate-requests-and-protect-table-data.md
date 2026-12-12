@@ -104,3 +104,7 @@ The server must still authenticate the request, authorize which directory rows a
 - Validate and parameterize server queries; allow-list SQL identifiers.
 - Apply authentication, authorization, and CSRF controls on the server.
 - Protect exports and keep internal error details private.
+
+## References
+
+- [OWASP Input Validation Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html), [DataTables server-side processing](https://datatables.net/manual/server-side)

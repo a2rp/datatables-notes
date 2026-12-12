@@ -156,3 +156,7 @@ Load the Buttons and Select extensions before creating `requests`. The status te
 ## Project review
 
 The page now supports selection, a status message, export, and a bulk action flow. The server must enforce permissions and data safety for both archive requests and exports.
+
+## References
+
+- [Select extension](https://datatables.net/extensions/select/), [Buttons extension](https://datatables.net/extensions/buttons/)

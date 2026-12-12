@@ -131,3 +131,7 @@ The task addition updates local table data. The order reload asks the server for
 - Pass `false` to preserve the current page during a reload.
 - Use API methods to change local table data.
 - Avoid unnecessary fetches and reload after successful application actions.
+
+## References
+
+- [DataTables API: ajax.reload](https://datatables.net/reference/api/ajax.reload())

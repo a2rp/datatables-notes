@@ -107,3 +107,7 @@ The example configures the user-facing control. The project must also load the c
 - Choose whether exports contain filtered, selected, hidden, or all rows.
 - Authorization must be enforced before data reaches the browser.
 - Protect CSV exports from formula interpretation and avoid exporting secrets.
+
+## References
+
+- [Buttons extension](https://datatables.net/extensions/buttons/), [HTML5 export buttons](https://datatables.net/extensions/buttons/examples/html5/)

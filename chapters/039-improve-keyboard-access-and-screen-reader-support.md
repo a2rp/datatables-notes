@@ -125,3 +125,7 @@ The input has a label, the status announces a concise result count, and the filt
 - Keep keyboard focus visible and actions operable without a mouse.
 - Announce concise state changes and do not rely on color alone.
 - Test with keyboard, screen readers, zoom, and narrow screens.
+
+## References
+
+- [DataTables accessibility manual](https://datatables.net/manual/accessibility), [W3C WAI Tables Tutorial](https://www.w3.org/WAI/tutorials/tables/)

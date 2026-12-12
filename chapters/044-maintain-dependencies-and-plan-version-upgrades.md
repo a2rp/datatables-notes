@@ -86,3 +86,7 @@ The plan upgrades related components together and checks features that depend on
 - Commit the manifest and lock file.
 - Upgrade in a branch, test behavior, and deploy with rollback available.
 - Avoid duplicate copies of DataTables assets.
+
+## References
+
+- [DataTables upgrade guide](https://datatables.net/upgrade/), [DataTables download builder](https://datatables.net/download/)

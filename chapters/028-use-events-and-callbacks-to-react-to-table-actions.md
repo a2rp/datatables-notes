@@ -122,3 +122,7 @@ The message updates after search, ordering, or paging redraws. The status semant
 - Callbacks help customize specific table lifecycle steps.
 - Register handlers once and keep the work lightweight.
 - Use text-safe DOM APIs and never mistake presentation for access control.
+
+## References
+
+- [DataTables events](https://datatables.net/reference/event/), [DataTables callbacks](https://datatables.net/reference/option/)

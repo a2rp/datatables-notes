@@ -83,3 +83,7 @@ This is suitable for harmless viewing preferences. Do not rely on saved state to
 - Saved state is not persistent application data or an access-control mechanism.
 - Never store secrets or sensitive user data as table state.
 - Consider shared devices, expiration, and reset behavior.
+
+## References
+
+- [stateSave option](https://datatables.net/reference/option/stateSave), [stateSaveCallback](https://datatables.net/reference/option/stateSaveCallback)

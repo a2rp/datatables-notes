@@ -198,3 +198,7 @@ Meera should appear first because `96` is the highest score. Selecting Blue leav
 - Can you explain why server-side authorization cannot be replaced by hidden columns?
 - Can you test empty, filtered, loading, and error states separately?
 - Can you use the DataTables API instead of changing rendered table HTML directly?
+
+## References
+
+- [DataTables examples](https://datatables.net/examples/), [DataTables API reference](https://datatables.net/reference/api/)

@@ -139,3 +139,7 @@ The unique IDs let the code select each record reliably. These changes are still
 - Draw after API updates to refresh the visible table.
 - Use stable IDs for records that can be edited or removed.
 - Treat database persistence as a separate, authorized server operation.
+
+## References
+
+- [DataTables API: rows.add()](https://datatables.net/reference/api/rows.add/), [row().data()](https://datatables.net/reference/api/row().data())

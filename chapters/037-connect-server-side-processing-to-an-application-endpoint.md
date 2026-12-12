@@ -157,3 +157,7 @@ Only the fixed allow-list and fixed direction strings are interpolated. Paramete
 - Validate every request value and cap page sizes.
 - Allow-list SQL sort columns and directions.
 - Scope queries and counts to the authenticated user's authorized records.
+
+## References
+
+- [Server-side processing protocol](https://datatables.net/manual/server-side), [ajax option](https://datatables.net/reference/option/ajax)

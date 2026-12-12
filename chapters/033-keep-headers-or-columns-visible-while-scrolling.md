@@ -90,3 +90,7 @@ Load the compatible FixedColumns extension. The first column should contain a sh
 - FixedColumns pins selected columns in a wide, horizontally scrollable table.
 - Load extensions that match the core version and styling package.
 - Check offsets, responsive behavior, and small-screen usability.
+
+## References
+
+- [FixedHeader extension](https://datatables.net/extensions/fixedheader/), [FixedColumns extension](https://datatables.net/extensions/fixedcolumns/)

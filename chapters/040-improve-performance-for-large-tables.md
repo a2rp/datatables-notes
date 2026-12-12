@@ -106,3 +106,7 @@ The endpoint should return only the fields needed by the table. Measure the resu
 - Deferred rendering can reduce DOM creation for data-sourced tables.
 - Use server-side processing when dataset transfer or client processing is too expensive.
 - Keep renderers and draw callbacks lightweight.
+
+## References
+
+- [DataTables performance manual](https://datatables.net/manual/tech-notes/3), [deferRender option](https://datatables.net/reference/option/deferRender)
